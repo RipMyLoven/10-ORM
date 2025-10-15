@@ -166,3 +166,4 @@ C:\Users\opilane\source\repos\Elektrikulu\obj\Debug\net9.0\ref\Elektrikulu.dll
 C:\Users\opilane\source\repos\Elektrikulu\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Users\opilane\source\repos\Elektrikulu\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\opilane\source\repos\Elektrikulu\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\opilane\source\repos\Elektrikulu\obj\Debug\net9.0\Elektrikulu.sourcelink.json

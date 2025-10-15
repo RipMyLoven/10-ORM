@@ -19,7 +19,7 @@ namespace Elektrikulu.Controllers
         }
 
         [HttpPost]
-        public async Task<List<Usage>> PostUsageAsync([FromBody] Usage usage)
+        public async Task<ActionResult<Task<Usage>>> PostUsageAsync([FromBody] Usage usage)
         {
             var startOfUse = usage.Start;
             var endOfUse = usage.End;
@@ -29,8 +29,20 @@ namespace Elektrikulu.Controllers
             var response = await _httpClient.GetAsync($"https://dashboard.elering.ee/api/nps/price?start={start}&end={end}");
             var responseBody = await response.Content.ReadAsStringAsync();
             var jsonDoc = JsonDocument.Parse(responseBody);
-            var prices = jsonDoc.RootElement.GetProperty("data").GetProperty("ee").EnumerateArray().ToList();
-            
+            var root = jsonDoc.RootElement;
+
+            if (!root.TryGetProperty("data", out var dataProperty))
+            {
+                return BadRequest("Vastuses puudub 'data' väli.");
+            }
+
+            if (!dataProperty.TryGetProperty("ee", out var eeProperty))
+            {
+                return BadRequest("Vastuses puudub 'ee' väli.");
+            }
+
+            var prices = eeProperty.EnumerateArray().ToList();
+
             double sum = 0;
 
             if (prices.Count == 1) // kui on tegemist sama tunniga, erinevad vaid minutid
@@ -60,7 +72,7 @@ namespace Elektrikulu.Controllers
 
             if (device == null)
             {
-                return _context.Usages.ToList();
+                return Ok (_context.Usages.ToList());
             }
 
             double totalUsageCost = sum / 1000000 * device.Watts;
@@ -69,7 +81,7 @@ namespace Elektrikulu.Controllers
             
             _context.Usages.Add(usage);
             _context.SaveChanges();
-            return _context.Usages.ToList();
+            return Ok (_context.Usages.ToList());
         }
 
         [HttpGet]

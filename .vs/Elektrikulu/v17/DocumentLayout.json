@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\opilane\\source\\repos\\Elektrikulu\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|c:\\users\\opilane\\source\\repos\\elektrikulu\\controllers\\usagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|solutionrelative:controllers\\usagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|c:\\users\\opilane\\source\\repos\\elektrikulu\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|c:\\users\\opilane\\source\\repos\\elektrikulu\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|solutionrelative:controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|c:\\users\\opilane\\source\\repos\\elektrikulu\\controllers\\usagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|solutionrelative:controllers\\usagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{71C8899B-68A2-4263-80D9-B2F3DFB0962E}|Elektrikulu.csproj|c:\\users\\opilane\\source\\repos\\elektrikulu\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -62,11 +62,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "launchSettings.json",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Elektrikulu\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "Properties\\launchSettings.json",
@@ -79,20 +79,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "UsageController.cs",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Elektrikulu\\Controllers\\UsageController.cs",
               "RelativeDocumentMoniker": "Controllers\\UsageController.cs",
               "ToolTip": "C:\\Users\\opilane\\source\\repos\\Elektrikulu\\Controllers\\UsageController.cs",
               "RelativeToolTip": "Controllers\\UsageController.cs",
-              "ViewState": "AgIAAIIAAAAAAAAAAAAowJwAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAAwHAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-15T07:41:48.779Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "DeviceController.cs",
               "DocumentMoniker": "C:\\Users\\opilane\\source\\repos\\Elektrikulu\\Controllers\\DeviceController.cs",
               "RelativeDocumentMoniker": "Controllers\\DeviceController.cs",
@@ -100,8 +100,7 @@
               "RelativeToolTip": "Controllers\\DeviceController.cs",
               "ViewState": "AgIAAEwAAAAAAAAAAAAIwFYAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:45:35.573Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T06:45:35.573Z"
             },
             {
               "$type": "Document",
@@ -113,8 +112,7 @@
               "RelativeToolTip": "Controllers\\CustomerController.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAA1wD8AAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:41:47.31Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T06:41:47.31Z"
             },
             {
               "$type": "Document",
@@ -174,8 +172,7 @@
               "RelativeToolTip": "Models\\Device.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:31:57.542Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T06:31:57.542Z"
             },
             {
               "$type": "Document",
@@ -199,8 +196,7 @@
               "RelativeToolTip": "Models\\Customer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-15T06:31:46.619Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T06:31:46.619Z"
             },
             {
               "$type": "Document",
@@ -212,8 +208,7 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-15T06:32:37.412Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-15T06:32:37.412Z"
             },
             {
               "$type": "Document",
